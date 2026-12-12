@@ -36,7 +36,3 @@ Suggestions, improvements and synthetic examples are welcome. Do not submit priv
 Inspired by Liza Adams and her work on Digital Twins, this project grew out of my own experimentation with AI as a thought partner, writing collaborator, and cybernetic teammate.
 
 I'm sharing this framework so others can build, personalize, and evolve their own.
-
-## License
-
-No open-source license has been selected yet. Review the licensing options before redistributing or adapting this repository.
